@@ -1,0 +1,40 @@
+name: baroplus
+description: A high-fidelity exam preparation system for Somali students.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.1.0
+  go_router: ^13.2.0
+  flutter_riverpod: ^2.4.9
+  font_awesome_flutter: ^10.7.0
+
+  # HTTP & API
+  dio: ^5.4.3
+  retrofit: ^4.1.0
+
+  # Local storage (tokens & user cache)
+  shared_preferences: ^2.2.3
+
+  # JSON serialization
+  json_annotation: ^4.9.0
+  math_expressions: ^3.1.0
+  intl: ^0.20.2
+  pdf: ^3.12.0
+  printing: ^5.14.3
+  universal_html: ^2.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  build_runner: ^2.4.8
+  json_serializable: ^6.7.1
+  retrofit_generator: ^8.1.0
+
+flutter:
+  uses-material-design: true
